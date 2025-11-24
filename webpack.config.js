@@ -7,22 +7,24 @@ module.exports = {
     output: {
         filename: 'main.js',
         path: path.resolve(__dirname, 'dist'),
-        clean: 'true',
+        clean: true,
     },
     devtool: "eval-source-map",
     devServer: {
-        watchFiles: ["./src/template.html"],
+        static: {
+            directory: path.resolve(__dirname, 'dist'),
+        },
+        watchFiles: ["./src/index.html"],
     },
     plugins: [
         new htmlWebpackPlugin({
             template: "./src/index.html",
-            filename: "main.html",
         }),
     ],
     module: {
         rules: [
             {
-                test: /\.css/i,
+                test: /\.css$/i,
                 use: [ "style-loader", "css-loader" ],
             }
         ]
