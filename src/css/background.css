@@ -1,0 +1,42 @@
+
+.home-wrapper{
+    background-image: url("../images/teichi-naruto.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: contain;
+    background-color: var(--primary-color);
+    height: 60vh;
+}
+
+.about-wrapper{
+    background-color: var(--contrast-one-color);
+    color: var(--contrast-two-color);
+}
+
+.menu-wrapper{
+    background-color: var(--supporting-color);
+    color: var(--primary-color);
+    padding: 0.05px;
+}
+
+.location-wrapper{
+    background-image: url("../images/bg-three.jpg");
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    padding: 0.05px;
+} 
+
+
+.contact-wrapper{
+    background-color: var(--contrast-two-color);
+    color: var(--primary-color);
+    padding: 0.05px;
+}
+
+footer{
+    background-color: var(--primary-color);
+    height: 2rem;
+    color: var(--contrast-two-color);
+    padding: 0.05px;
+}
