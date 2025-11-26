@@ -6,4 +6,6 @@ export default function createFooter() {
     footer.appendChild(createLinks('Ali Haider', "https://github.com/alihaider1145"));
     footer.appendChild(document.createTextNode(' for '));
     footer.appendChild(createLinks('The Odin Project', "https://theodinproject.com"));
+
+    return footer;
 }

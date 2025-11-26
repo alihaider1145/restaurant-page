@@ -8,4 +8,6 @@ export default function createContact() {
     contactTitle.classList.add('title');
     const contactContent = createBox('div', 'contact__content', contactSection);
     contactContent.innerHTML = `absolutelyareal@gmail.com <br> 123 456 789`;
+
+    return contactWrapper;
 }

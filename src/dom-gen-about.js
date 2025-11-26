@@ -1,8 +1,9 @@
 import { createBox, createTextBox } from "./dom-elements";
+import { default as createHome } from "./dom-gen-home";
 
 export default function createAbout(){
-    const aboutWrapper = createBox('div', 'about-wrapper', document.body);
-    const aboutSection = createBox('section', 'about', aboutWrapper);
+    const homeWrapper = createHome();
+    const aboutSection = createBox('section', 'about', homeWrapper);
     aboutSection.id = 'about';
     const aboutTitle = createTextBox('div', 'about__title', 'Our Story', aboutSection);
     aboutTitle.classList.add('title');

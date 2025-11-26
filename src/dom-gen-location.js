@@ -8,4 +8,6 @@ export default function createLocation() {
     locationTitle.classList.add('title');
     const locationContent = createBox('div', 'location__content', locationSection);
     locationContent.innerHTML = "<span>Studio Pierrot</span> <br> Shiromenjaku <br> Mitaka <br> Tokyo <br> Japan"
+
+    return locationWrapper;
 }
