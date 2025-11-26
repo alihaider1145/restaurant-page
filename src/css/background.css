@@ -6,11 +6,16 @@
     background-size: contain;
     background-color: var(--primary-color);
     height: 60vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: end;
 }
 
 .about-wrapper{
     background-color: var(--contrast-one-color);
     color: var(--contrast-two-color);
+    padding: 0.05px;
 }
 
 .menu-wrapper{

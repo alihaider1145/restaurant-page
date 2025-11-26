@@ -96,14 +96,7 @@ header button{
 /* --------------
 ------home
 -------------- */
-
-.home-wrapper{
-    display: flex;
-    align-items: center;
-    justify-content: end;
-}
-
-#home{
+.home{
     text-align: center;
     width: 70vw;
 }
