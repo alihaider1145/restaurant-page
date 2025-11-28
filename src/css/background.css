@@ -3,23 +3,22 @@
     height: calc(100vh - 4rem);
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
 }
 
-.home{
+.home-background{
+    flex-grow: 1;
     background-image: url("../images/teichi-naruto.png");
     background-repeat: no-repeat;
     background-position: left bottom;
     background-size: contain;
     background-color: var(--primary-color);
-    flex-grow: 1;
 
     display: flex;
     flex-direction: column;
     justify-content: center;  
-    align-items: center;
-    width: 100vw;
+    align-items: end;
 }
 
 .about{
@@ -33,6 +32,7 @@
     color: var(--primary-color);
     height: calc(100vh - 4rem);
     padding: 0.05px;
+    flex-grow: 1;
 }
 
 .location-wrapper{
@@ -41,7 +41,17 @@
     background-position: center top;
     background-size: cover;
     padding: 0.05px;
+
+    flex-grow: 1;
 } 
+
+.contact-background{
+    height: calc(100vh - 4rem);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+}
 
 
 .contact-wrapper{
